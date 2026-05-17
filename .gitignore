@@ -34,3 +34,9 @@ setup.log
 
 # Local OPAM switch
 _opam/
+
+/_build/
+/ft_turing
+*.bc
+*.exe
+

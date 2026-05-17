@@ -1,0 +1,11 @@
+|__________________________________________________________|
+|                                                          |
+| Usage: ft_turing [-h] </path/to/.json>  <input_string>   |
+|__________________________________________________________|
+|                                                          |
+| positional arguments:                                    |
+|   jsonfile            json description of the machine    |
+|   input               input of the machine               |
+| optional arguments:                                      |
+|   -h, --help          show this help message and exit"   |
+|__________________________________________________________|
